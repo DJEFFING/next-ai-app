@@ -1,0 +1,97 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../app/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model User {
+  id           String   @id @default(cuid())
+  username     String   @unique
+  email        String   @unique
+  password     String
+  clerk_id     Int
+  img_profile  String?
+  isVerified   Boolean  @default(false)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  linkedInContents LinkedInContent[]
+  mediaContents    MediaContent[]
+  tools            Tool[]
+  emailGenerates   EmailGenerate[]
+
+  @@map("users")
+}
+
+model LinkedInContent {
+  id               String   @id @default(cuid())
+  title            String
+  description      String   @db.Text
+  img_url          String?
+  publication_date DateTime
+  publication_hour String
+  status           String
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("linkedin_contents")
+}
+
+model MediaContent {
+  id               String   @id @default(cuid())
+  title            String
+  description      String   @db.Text
+  media_url        String
+  publication_date DateTime
+  publication_hour String
+  status           String
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("media_contents")
+}
+
+model Tool {
+  id        String   @id @default(cuid())
+  name      String
+  token     String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("tools")
+}
+
+model EmailGenerate {
+  id          String  @id @default(cuid())
+  name        String
+  destination String
+  object      String
+  contexte    String  @db.Text
+  objectif    String
+  language    String
+  size        String
+  ton         String
+  style       String
+  humor       String?
+  emoji       String?
+  content     String  @db.Text
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("email_generates")
+}

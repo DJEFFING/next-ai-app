@@ -1,0 +1,39 @@
+// 1. Utilisateur développeur
+{
+  "username": "jean_dupont",
+  "email": "jean.dupont@email.com",
+  "password": "SecurePass123!",
+  "img_profile": "https://i.pravatar.cc/150?img=12"
+}
+
+// 2. Utilisatrice designer
+{
+  "username": "marie_martin",
+  "email": "marie.martin@gmail.com",
+  "password": "MyP@ssw0rd2024",
+  "img_profile": "https://i.pravatar.cc/150?img=5"
+}
+
+// 3. Utilisateur sans photo de profil
+{
+  "username": "pierre_dubois",
+  "email": "pierre.dubois@company.fr",
+  "password": "StrongP@ss456",
+  "img_profile": null
+}
+
+// 4. Utilisateur manager
+{
+  "username": "sophie_laurent",
+  "email": "sophie.laurent@enterprise.com",
+  "password": "Admin123!Secure",
+  "img_profile": "https://i.pravatar.cc/150?img=9"
+}
+
+// 5. Utilisateur international
+{
+  "username": "carlos_rodriguez",
+  "email": "carlos.rodriguez@tech.es",
+  "password": "CarlosPass2024!",
+  "img_profile": "https://i.pravatar.cc/150?img=33"
+}

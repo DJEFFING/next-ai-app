@@ -1,6 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import 'bootstrap/dist/css/bootstrap.min.css';
+import AppBarLayout from "./layouts/appBarLayout";
+import { BrowserRouter } from "react-router-dom";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -27,7 +30,10 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <BrowserRouter>
+        <AppBarLayout/>
         {children}
+        </BrowserRouter>
       </body>
     </html>
   );
