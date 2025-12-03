@@ -1,0 +1,75 @@
+// 1. Email professionnel formel
+{
+  "name": "Jean Dupont",
+  "destination": "Marie Martin, Directrice RH",
+  "object": "Candidature pour le poste de Développeur Full Stack",
+  "contexte": "Suite à l'annonce publiée sur LinkedIn concernant le poste de Développeur Full Stack, je souhaite vous présenter ma candidature. Avec 5 ans d'expérience en développement web et une expertise en React et Node.js, je pense correspondre au profil recherché.",
+  "objectif": "Obtenir un entretien d'embauche et présenter mon expérience en détail",
+  "language": "français",
+  "size": "moyen",
+  "style": "professionnel",
+  "ton": "Neutre",
+  "humor": "sérieux",
+  "emoji": "non"
+}
+
+// 2. Email amical informel
+{
+  "name": "Sophie Laurent",
+  "destination": "Pierre Dubois, ancien collègue",
+  "object": "Invitation à déjeuner la semaine prochaine",
+  "contexte": "Cela fait longtemps qu'on ne s'est pas vus depuis que tu as quitté l'entreprise. J'ai appris que tu travailles maintenant dans le quartier et je me disais qu'on pourrait se retrouver.",
+  "objectif": "Organiser un déjeuner pour rattraper le temps perdu",
+  "language": "français",
+  "size": "court",
+  "style": "informel",
+  "ton": "Amical",
+  "humor": "positif",
+  "emoji": "modéré"
+}
+
+// 3. Email de réclamation assertif
+{
+  "name": "Marc Lefebvre",
+  "destination": "Service Client TechStore",
+  "object": "Réclamation urgente - Commande #45632 non conforme",
+  "contexte": "J'ai reçu ma commande le 28 novembre et le produit ne correspond absolument pas à ce qui était annoncé sur votre site. De plus, l'article est endommagé. C'est la troisième fois que je rencontre ce problème avec votre entreprise.",
+  "objectif": "Obtenir un remboursement complet et une compensation pour les désagréments",
+  "language": "français",
+  "size": "moyen",
+  "style": "formel",
+  "ton": "Agressif",
+  "humor": "sérieux",
+  "emoji": "non"
+}
+
+// 4. Email commercial en anglais
+{
+  "name": "Emma Wilson",
+  "destination": "David Brown, CEO of StartupTech",
+  "object": "Partnership Opportunity - AI Solutions for Your Business",
+  "contexte": "I came across your company's recent expansion in the AI sector and was impressed by your innovative approach. Our company specializes in providing cutting-edge AI solutions that could complement your current offerings perfectly.",
+  "objectif": "Schedule a meeting to discuss potential collaboration opportunities",
+  "language": "anglais",
+  "size": "moyen",
+  "style": "professionnel",
+  "ton": "Amical",
+  "humor": "positif",
+  "emoji": "non"
+}
+
+// 5. Email de demande d'information en espagnol
+{
+  "name": "Carlos Rodriguez",
+  "destination": "Hotel Barcelona Premium",
+  "object": "Consulta sobre disponibilidad y tarifas para evento corporativo",
+  "contexte": "Estoy organizando un evento corporativo para 50 personas en marzo de 2025 y me gustaría conocer las opciones que ofrecen para este tipo de eventos, incluyendo salas de conferencias, catering y alojamiento.",
+  "objectif": "Recibir información detallada sobre servicios y obtener un presupuesto",
+  "language": "espagnol",
+  "size": "moyen",
+  "style": "formel",
+  "ton": "Neutre",
+  "humor": "neutre",
+  "emoji": "non"
+}
+

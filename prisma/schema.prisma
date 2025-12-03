@@ -82,6 +82,7 @@ model EmailGenerate {
   objectif    String
   language    String
   size        String
+  ton         String
   style       String
   humor       String?
   emoji       String?
